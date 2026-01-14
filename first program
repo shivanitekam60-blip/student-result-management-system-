@@ -1,0 +1,37 @@
+# Student Result Management System
+
+print("===== Student Result System =====")
+
+name = input("Enter student name: ")
+roll_no = input("Enter roll number: ")
+
+# marks input
+maths = int(input("Enter Maths marks: "))
+science = int(input("Enter Science marks: "))
+english = int(input("Enter English marks: "))
+
+# total & percentage
+total = maths + science + english
+percentage = total / 3
+
+# result & grade
+if percentage >= 60:
+    result = "Pass"
+    grade = "A"
+elif percentage >= 50:
+    result = "Pass"
+    grade = "B"
+elif percentage >= 40:
+    result = "Pass"
+    grade = "C"
+else:
+    result = "Fail"
+    grade = "F"
+
+print("\n----- RESULT -----")
+print("Name:", name)
+print("Roll No:", roll_no)
+print("Total Marks:", total)
+print("Percentage:", percentage)
+print("Result:", result)
+print("Grade:", grade)
